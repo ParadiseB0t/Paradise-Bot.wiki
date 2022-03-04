@@ -24,20 +24,6 @@ npm install
 - Rename `.env.example` to `.env` and fill the values
 - After installation finishes type `npm run dev` to start the bot
 
-## Features
-- **Expire-Punishments**: If a user tries to bypass a mute or ban, it will notice this and inflict the punishment back to the user.
-- **Greeting**: Customizable welcome and farewell embeds
-- **Status-Changer**: Change your bots status without editing the code!
-
-## Categories
-
-- Admin: `Simjoin`
-- Api Examples: `get`, `post`, `delete`
-- Configuration: `Addrole`, `role`, `send`, `setwelcome`, `status`
-- Information: `ping`, `whois`
-- Moderation: `kick`, `ban`, `cc (Purge/ clear channel)`, `mute`, `Warn System`
-- Testing: `embed`, `buton`
-- Utility: `Avatar`, `Banner`, `Color`, `CustomAvatar`
 
 ## 🤝 Contributing
 
