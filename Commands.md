@@ -1,64 +1,79 @@
 Here is the list of commands on Pogy, alongside a short brief description into what each command is! I hope this is useful!
 
 ***
+ ## Activities
+* **betrayal** - Launches betrayal activity
+* **checkers** - Launches checkers activity
+* **chess** - Launches chess activity
+* **doodlecrew** - Launches doodlecrew activity
+* **oco** -Launches fishington activity
+* **youtube** - Launches watch together activity
+
+***
+
  ## Admin
-* **send.ts** - Sends a message as the bot!
-* **simjoin.ts** - Simulates a member joining
+* **send** - Sends a message as the bot!
+* **simjoin** - Simulates a member joining
 ***
  
  ## Api Examples
-* **delete.ts** - Example of a DELETE request
-* **get.ts** - Example of a GET request
-* **post.ts** - Example of a POST request
+* **delete** - Example of a DELETE request
+* **get** - Example of a GET request
+* **post** - Example of a POST request
 ***
 
  ## Collectors
-* **message.ts** - Message Collector
-* **reaction.ts** - Reaction Collector
+* **message** - Message Collector
+* **reaction** - Reaction Collector
 ***
 
  ## Configuration
-* **addrole.ts** - Adds a role to the auto role message
-* **role.ts** - Gives a role to a user
-* **send.ts** - Sends a message as the bot in a specified channel
-* **setwelcome.ts** - Sets the welcome channels
+* **addrole** - Adds a role to the auto role message
+* **role** - Gives a role to a user
+* **send** - Sends a message as the bot in a specified channel
+* **setwelcome** - Sets the welcome channels
 ***
 
  ## Fun
-* **echo.ts** - Repeats back what you type in
+* **echo** - Repeats back what you type in
 ***
 
  ## Information
-* **help.ts** - Sends the command list
-* **info.ts** - Displays the bots information + Github link
-* **ping.ts** - Fetches the client latency
-* **whois.ts** - Find information on a specified user
+* **help** - Sends the command list
+* **info** - Displays the bots information + Github link
+* **ping** - Fetches the client latency
 ***
 
  ## Moderation
-* **ban.ts** - Bans a specifed user
-* **cc(clear).ts** - Deletes multiple messages at once
-* **kick.ts** - Kicks a specifed user
-* **mute.ts** - Mutes a specifed user
-* **nick.ts** - Sets a Users NickName
-* **warn.ts** - Warns a specifed user
+* **ban** - Bans a specifed user
+* **cc(clear)** - Deletes multiple messages at once
+* **kick** - Kicks a specifed user
+* **mute** - Mutes a specifed user
+* **nick** - Sets a Users NickName
+* **warn** - Warns a specifed user
+***
+
+ ## Other
+* **e** - Sussy
 ***
 
  ## Owner
-* **dm.ts** - Dms a specified user as the bot
-* **eval.ts** - Evaluates the specifed code
-* **status.ts** - Updates the status for the bot
+* **dm** - Dms a specified user as the bot
+* **eval** - Evaluates the specifed code
+* **servers** - shows all the servers the bot is in (Updates to come soon!!)
+* **status** - Updates the status for the bot
 ***
 
  ## Utility
-* **avatar.ts** - Displays a users avatar
-* **banner.ts** - Displays a users banner (If applicable)
-* **color.ts** - Display a hex color swatch and convert to RGB, HSL, and CMYK
-* **customavatar.ts** - Displays a users custom avatar (If applicable)
+* **avatar** - Displays a users avatar
+* **banner** - Displays a users banner (If applicable)
+* **color** - Display a hex color swatch and convert to RGB, HSL, and CMYK
+* **customavatar** - Displays a users custom avatar (If applicable)
+* **userinfo** - Find information on a specified user
 ***
 
  ## Testing
-* **button.ts** - Sends a button
-* **embed.ts** - Sends an embed
-* **page.ts** - Creates an embed Pagination
+* **button** - Sends a button
+* **embed** - Sends an embed
+* **page** - Creates an embed Pagination
 ***
