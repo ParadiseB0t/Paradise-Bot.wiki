@@ -22,7 +22,7 @@ cd Pogy-discord-bot-TS
 npm install
 ```
 
-- Rename `.env.example` to `.env` and fill the values
+- Rename `config.example.ts` to `config.ts` and fill the values
 - After installation finishes type `npm run dev` to start the bot
 
 
