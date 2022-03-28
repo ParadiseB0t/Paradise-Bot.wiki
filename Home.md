@@ -4,7 +4,7 @@
 
 > An awesome multipurpose discord bot build using [discord.js v13](https://discord.js.org) with support for slash commands and context menus
 > An awesome multipurpose discord bot build using [WOKCommands](https://github.com/AlexzanderFlores/WOKCommands) for a clean looking command handler
-> Fully Slash commands, with easy return to legacy if you need to go back!
+> Fully equipped for Slash Commands Only! (Can easily enable legacy commands again!)
 
 > Main Bot: [Invite Here](https://discord.com/api/oauth2/authorize?client_id=870778492999061524&scope=bot+applications.commands&permissions=275380301174)
 
@@ -17,15 +17,16 @@
 ## 🚀 Getting Started
 
 ```
-git clone https://github.com/LoopyChimp/Pogy-discord-bot-TS.git
-cd Pogy-discord-bot-TS
+git clone https://github.com/ParadiseB0t/Paradise-Bot.git
+cd Paradise-Bot
 npm install
 ```
 
-- Rename `config.example.ts` to `config.ts` and fill the values
+- Rename `.config.example.ts` to `.config.ts` and fill the values
 - After installation finishes type `npm run dev` to start the bot
+- Visit the wiki to understand the SRC folder better! https://github.com/ParadiseB0t/Paradise-Bot/wiki
 
 
 ## 🤝 Contributing
 
-- Feel free to [Fork](https://github.com/LoopyChimp/Pogy-discord-bot-TS/fork) this repository, create a feature branch and submit a pull request
+- Feel free to [Fork](https://github.com/ParadiseB0t/Paradise-Bot/fork) this repository, create a feature branch and submit a pull request
